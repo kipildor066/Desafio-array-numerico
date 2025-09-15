@@ -7,7 +7,7 @@ def cargar_numeros():
         bandera = False
         while bandera == False:
             numero = int(input(f"Ingrese el numero {i+1}: "))
-            if numero > -1000 or numero < 1000:
+            if numero > -1000 and numero < 1000:
                 mis_numeros[i] = numero
                 bandera = True
             else:
@@ -16,4 +16,4 @@ def cargar_numeros():
             
     return mis_numeros
 
-print(cargar_numeros())
+#cargar_numeros()
